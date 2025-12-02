@@ -1,0 +1,67 @@
+src	mt	pe	label
+keys	teclas	claves	0
+resumes when lower than 20%	se reanudará cuando se encuentre por menos del 20 %.	se reanudará cuando esté por debajo del 20 %.	0
+[TAG] will have admin privileges so they can monitor & manage family devices	[TAG] tendrá privilegios administrativos para que puedan supervisar y administrar los dispositivos de su familia	[TAG] tendrá privilegios de administrador. De esta manera, podrá supervisar y administrar los dispositivos de su familia	1
+USB Secure Folder Mode	Modo de carpeta USB seguro Carpeta segura por USB	Postediting changes are marked in blue	0
+Go online to start playing	Conéctate para empezar a jugar	Conéctate para empezar a reproducir contenido	0
+You're offline	Estás desconectado	No estás en línea.	0
+In order to share location on Family Space, you will need to manually allow the permission on the app settings.	Para compartir tu ubicación en el Espacio familiar, tendrás que otorgar manualmente el permiso en la configuración de la aplicación.	Para compartir tu ubicación en Family Space, tendrás que otorgar manualmente el permiso en los ajustes de la aplicación.	0
+Monitor your firmware security, get alerts and take action	Controla la seguridad del firmware, obtén alertas y responde	Controla la seguridad del firmware, recibe alertas y toma medidas	0
+Bad pixel test	Prueba de píxeles mala	Prueba de píxeles muertos	0
+Family Space is not supported on this device	El espacio familiar no es compatible con este dispositivo	Family Space no es compatible con este dispositivo	0
+"Tap ""Use here"" to continue use in this device"	"Presiona ""Usar aquí"" para seguir usando el dispositivo."	"Toca ""Usar aquí"" para seguir usándola en este dispositivo."	0
+"Lava
+"	Lava	Anaglifo	0
+Different support to different people	Soporte diferente para Se adapta a diferentes personas	Postediting changes are marked in blue	0
+"Try again later\.\.\.
+"	Intenta de nuevo más tarde.\.\.	Intenta de nuevo más tarde\.\.\.	1
+Please wait [TAG] seconds to resend.	Espera [TAG] segundos para enviar de nuevo.	Espera [TAG] segundos para enviarlo de nuevo.	1
+Use [TAG] device to…	Usa [TAG] un dispositivo para…	Usa el dispositivo de [TAG] para…	0
+Please, connect to Wi-Fi and try to download again.	Conéctate a Wi-Fi e intenta descargar de nuevo.	Conéctate a una red Wi-Fi e intenta descargar el contenido de nuevo.	0
+Must have at least 8 characters, including at 1 letter and 1 number	Debe tener por lo menos 8 caracteres, incluida 1 letra y 1 número	Debe tener, por lo menos, 8 caracteres con 1 letra y 1 número incluidos.	0
+Turn on the device again, and if it reoccurs,contact the customer center (1544-0010).	Enciende el dispositivo nuevamente y, si se restablece vuelve a ocurrir, comunícate con el centro de atención al cliente (1544-0010).	Postediting changes are marked in blue	0
+Rest PIN test	Prueba de PIN de reposo	Prueba de restablecimiento de PIN	0
+Auto lock authentication of 2	Autocompletar autenticación Autenticación de Bloqueo automático de 2	Postediting changes are marked in blue	0
+"3800mAh non-removable
+"	3800mAh no extraíble	3,800 mAh no extraíble	1
+Jump right in!	¡Saltar hacia la derecha!	¡Comienza ahora mismo!	0
+To let the Phone app use your mic, swipe down the top to open Quick Settings, then tap Mic Acess.	Para permitir que la aplicación del teléfono Teléfono utilice tu micrófono, desliza hacia arriba para abrir la configuración rápida los Ajustes rápidos y, luego, presiona Acceso al micrófono.	Postediting changes are marked in blue	0
+"When you move files, they will be removed from their original folder.
+"	Cuando mover los archivos, se quitarán de su carpeta original.	Cuando muevas archivos, se quitarán de su carpeta original.	1
+"Move or copy files out of your secure folder
+"	Mover o copiar archivos de la carpeta segura	Mover o copiar archivos fuera de tu carpeta segura	1
+When you enable USB transfer, Secure folder will be added as an option in USB settings.	Si habilitas la transferencia mediante USB, se agregará una carpeta segura como opción en la configuración de USB.	Si habilitas la transferencia mediante USB, se agregará una Carpeta segura como opción en los ajustes de USB.	1
+Onboarding tutorials	Tutoriales de inclución 	Tutoriales de introducción	0
+Invalid code	Invalid code Código no valido	Postediting changes are marked in blue	0
+CLI music	Música en pantalla externa	Música en la pantalla externa	1
+Logging out of Family Space	Cerrando sesión del espacio familiar...	Cerrando sesión del Family Space...	0
+You've reached the [TAG] person limit	Alcanzaste el límite de personas [TAG]	Alcanzaste el límite de [TAG] personas	0
+Invalid verification code, please ask for a new invite	Código de verificación no válido. Pídele una nueva invitación.	El código de verificación no es válido. Solicita una invitación nueva.	0
+"blocky
+
+"	bloqueado	bloques	0
+No permission!	Sin permisos	Sin permiso.	1
+Device integrity	integración del dispositivo	integridad del dispositivo	1
+tap 7 times on the background	toca 7 veces en el fondo de la pantalla	toca 7 veces el fondo de la pantalla	1
+Stay connected	Mantente conectado	Conservar conexión	0
+pair	vincular	sincronizar	0
+"Main6.9"" FHD+ pOLED 165Hz display(2640 x 1080) | 413ppiExternal1.5"" OLED display(194 x 368) | 282ppi
+"	"Pantalla principal6.9"" FHD+ pOLED de 165 Hz (2600 x 1080) | 413 ppiExterna1.5"" OLED de (194 x 368) | 282 ppi"	"Pantalla principal6.9"" FHD+ pOLED de 165 Hz (2640 x 1080) | 413 ppiExterna1.5"" OLED de (194 x 368) | 282 ppi"	1
+Code sent!	Código enviado	Código enviado.	1
+Help your family's screen time	Ayuda al tiempo de pantalla de tu familia	Ayuda con el tiempo en pantalla de tu familia	1
+Quick settings	configuración rápida	ajustes rápidos	0
+"To enable this feature for the required apps, go to App settings.
+"	Para habilitar esta función para las aplicaciones requeridas, ve a Configuración de aplicación.	Si deseas habilitar esta función para las aplicaciones requeridas, ve a Ajustes de aplicaciones.	0
+"
+OSAndroid™ 13 + 3 upgradesMem / Storage8GB/256GBChipsetSnapdragon 7 Gen 1 Mobile Platform"	OSAndroid™ 13 + 3 actualizacionesMem / Storage8 GB/256 GBChipsetSnapdragon 7 Gen 1 Mobile Platform	SOAndroid™ 13 + 3 actualizacionesMemoria/almacenamiento8 GB/256 GBChipsetSnapdragon 7 Gen 1 Mobile Platform	1
+Please note that if Family Space is uninstalled, the restrictions will be removed from the device.	Tenga Ten en cuenta que, si el Espacio familiar se desinstala Family Space, se desinstala, quitarán las restricciones se quitarán del dispositivo.	Postediting changes are marked in blue	0
+Can't connect to [TAG]	No me puedo conectar a [TAG]	No se puede establecer conexión con [TAG]	0
+Change the lens	Cómo cambiar el lente	Cambiar el lente	0
+If you try to make an emergency call, your device will automatically use the mobile network.	Si intenta realizar una llamada de emergencia, el dispositivo utilizará automáticamente la red móvil.	Si intentas realizar una llamada de emergencia, el dispositivo utilizará automáticamente la red móvil.	1
+try again	intenta nuevamente	intenta de nuevo	0
+Quickly call your contacts from your external display by adding them to favorites.	Llama rápidamente a tus contactos desde tu pantalla externa si los agregas a tus favoritos. 	Agrega contactos a tus favoritos para llamarlos rápidamente desde la pantalla externa.	0
+"DesignOne-of-a-kindfoldable design
+"	DiseñoDiseño intercambiableuno de los bordes de pantalla	DiseñoDiseño plegableúnico	0
+See notifications when lock screen is off	Ve notificaciones cuando la pantalla de bloqueo está desactivada	Ver notificaciones cuando la pantalla de bloqueo está desactivada	1
+"Clock face
+"	carátula del reloj	cara de reloj	0

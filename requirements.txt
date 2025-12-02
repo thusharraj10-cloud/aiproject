@@ -1,0 +1,13 @@
+transformers
+
+datasets
+
+torch
+
+sacrebleu
+
+sentencepiece
+
+pandas
+
+openpyxl
